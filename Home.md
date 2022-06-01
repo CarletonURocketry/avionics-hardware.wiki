@@ -10,6 +10,7 @@ In the following sections, you can learn about the various hardware modules we u
 
 
 #### Sensor Board
-#### Micro-Controller-Unit (MCU) Board
+#### MCU Board
 #### Radio Board
+#### Power Board
 
