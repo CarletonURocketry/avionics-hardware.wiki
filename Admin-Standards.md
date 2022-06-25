@@ -14,4 +14,6 @@ All CUInSpace hardware must have documentation. Both executives and regular memb
 
 This documentation must exist in two places:
 1. In your eagle schematic file. Outline circuit elements, briefly describe what each part of a board does, and its inputs and outputs. You do not need to walk through your design process, just make sure that someone can look at the schematic and understand how the big pieces go together.
-2. In the avionics-hardware wiki. See the "[Stack Hardware in Detail](https://github.com/CarletonURocketry/avionics-hardware/wiki/Stack-Hardware-in-Detail)" section
+2. In the avionics-hardware wiki. See the "[Stack Hardware in Detail](https://github.com/CarletonURocketry/avionics-hardware/wiki/Stack-Hardware-in-Detail)" section. A revision of the board description must be made. Update any changed connections, ICs, or other relevant elements in this section and send a copy of the revised text to a github admin to update the section. 
+
+Note about documentation: This is the responsibility of the designer of the board. You MUST provide documentation with your board, do not expect a team lead to provide it for you, as they likely have no idea how your design works.
