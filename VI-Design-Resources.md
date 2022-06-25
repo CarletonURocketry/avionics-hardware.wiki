@@ -2,4 +2,4 @@
 
 ## Design TextBooks
 
-## Other Resources
+## Avionics Diagrams
