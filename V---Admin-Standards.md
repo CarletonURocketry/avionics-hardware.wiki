@@ -1,4 +1,4 @@
-## Naming CUInSpace Hardware Files & Folders
+## Naming Files & Folders
 All CUInSpace hardware must have appropriate file and folder names to ensure consistency across designs and board versions. 
 
 Eagle schematic and board file names will appear as follows: **XXX_REVY.brd** / **XXX_REVY.sch**
