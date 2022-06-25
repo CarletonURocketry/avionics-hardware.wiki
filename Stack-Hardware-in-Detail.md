@@ -27,7 +27,7 @@ Key ICs:
 * 
 
 ### Outline of Operation
-The XXX board shall perform the following tasks:
+The RF board shall perform the following tasks:
 * 
 
 ## SEN Board - REV B
@@ -42,7 +42,7 @@ Key ICs:
 * 
 
 ### Outline of Operation
-The XXX board shall perform the following tasks:
+The SEN board shall perform the following tasks:
 * 
 
 ## PWR Board - REV D
@@ -57,7 +57,7 @@ Key ICs:
 * 
 
 ### Outline of Operation
-The XXX board shall perform the following tasks:
+The PWR board shall perform the following tasks:
 * 
 
 ## DEP Board - REV B
@@ -72,7 +72,7 @@ Key ICs:
 * 
 
 ### Outline of Operation
-The XXX board shall perform the following tasks:
+The DEP board shall perform the following tasks:
 * 
 
 ## CON Board - REV C
@@ -87,6 +87,6 @@ Key ICs:
 * 
 
 ### Outline of Operation
-The XXX board shall perform the following tasks:
+The CON board shall perform the following tasks:
 * 
 
