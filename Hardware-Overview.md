@@ -17,8 +17,9 @@ The sensor board gathers information about the rocket's environment to be used b
 ### Power Board
 The power board converts and regulates the power that is delivered to the rest of the stack. It receives power from an external battery and steps down the voltage to 3.3, 5, and 12 volt rails to power other boards. 
 
+### Deployment Board
+The deployment board is responsible for firing the rocket's ematches. It receives the signal to fire via GPIO logic high signal from the MCU board. 
+
 ### Connector Board
 The connector board hosts the physical connections to other parts of the rocket. This includes connections to arming switches, ematches, and the external battery that powers the stack. 
 
-### Deployment Board
-The deployment board is responsible for firing the rocket's ematches. It receives the signal to fire via GPIO logic high signal from the MCU board. 
