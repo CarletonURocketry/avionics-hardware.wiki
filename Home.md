@@ -1,6 +1,6 @@
 Welcome to the avionics-hardware wiki!
 
-### What is Avionics Hardware?
+### What is The Avionics Hardware?
 The avionics hardware is a collection of circuit boards and other supporting hardware that allow the CUInSpace rocket to perform critical functions. These electronics provide the rocket with the ability to process data about its environment, such as taking pressure readings, which are then used to perform functions such as parachute deployment. 
 
 ### How Can I Contribute?
