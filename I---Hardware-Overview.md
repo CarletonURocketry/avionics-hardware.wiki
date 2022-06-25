@@ -23,3 +23,8 @@ The deployment board is responsible for firing the rocket's ematches. It receive
 ### Connector Board
 The connector board hosts the physical connections to other parts of the rocket. This includes connections to arming switches, ematches, and the external battery that powers the stack. 
 
+## The Ground Station
+The ground station board is the second half of the bridge between the MCU board and the ground station computer. Power and data connections to the ground station computer are made via USB.
+
+## The Nose Cone Boards
+The nose cone boards are currently in development. When complete, the nose cone board should be able to compare pitot tube pressure readings to ambient pressure readings to extrapolate the velocity of the rocket. These boards will be located in the nose of the rocket. 
