@@ -2,7 +2,11 @@
 
 'The Stack' is a collection of printed circuit boards (PCBs). These PCBs collect sensor data, process it, then use it to actuate other rocket systems or send the data to be stored. The boards are connected vertically, and use sets of shared header pins to make electrical connections between the boards. These header pins carry power and data between the boards. This allows the connector board in the bottom of the stack to interface with the MCU board all the way at the top of the stack. 
 
-![Section of 2019 Avionics Stack](align= "center" https://github.com/CarletonURocketry/guides-and-manuals/blob/master/hardware-images/STACK_2019.png)
+<p align='center'>
+<kbd>
+<img src= "https://github.com/CarletonURocketry/guides-and-manuals/blob/master/hardware-images/STACK_2019.png">
+</kbd>
+</p>
 
 A brief description of each board is provided below.
 
