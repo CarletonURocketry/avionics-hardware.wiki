@@ -60,7 +60,7 @@ Key ICs:
 The XXX board shall perform the following tasks:
 * 
 
-## XXX Board - REV Y
+## PWR Board - REV Y
 ### Hardware Features
 Data Connections:
 * 
@@ -75,7 +75,7 @@ Key ICs:
 The XXX board shall perform the following tasks:
 * 
 
-## XXX Board - REV Y
+## DEP Board - REV Y
 ### Hardware Features
 Data Connections:
 * 
@@ -90,7 +90,7 @@ Key ICs:
 The XXX board shall perform the following tasks:
 * 
 
-## XXX Board - REV Y
+## CON Board - REV Y
 ### Hardware Features
 Data Connections:
 * 
