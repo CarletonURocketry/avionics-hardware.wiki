@@ -28,11 +28,11 @@ Power Connections:
 Key ICs:
 * 
 
+Approx Max Current Draw: 50mA 
+
 ### Outline of Operation
 The RF board shall perform the following tasks:
 * 
-
-Approx Max Current Draw: 50mA 
 
 ## SEN Board - REV B
 ### Hardware Features
@@ -45,11 +45,11 @@ Power Connections:
 Key ICs:
 * 
 
+Approx Max Current Draw:50mA
+
 ### Outline of Operation
 The SEN board shall perform the following tasks:
 * 
-
-Approx Max Current Draw:50mA
 
 ## PWR Board - REV D
 ### Hardware Features
@@ -62,12 +62,11 @@ Power Connections:
 Key ICs:
 * 
 
+Approx Max Current Draw: ? 
 
 ### Outline of Operation
 The PWR board shall perform the following tasks:
 * 
-
-Approx Max Current Draw: ? 
 
 ## DEP Board - REV B
 ### Hardware Features
@@ -80,11 +79,11 @@ Power Connections:
 Key ICs:
 * 
 
+Approx Max Current Draw: N/A (5A for 1s)
+
 ### Outline of Operation
 The DEP board shall perform the following tasks:
 * 
-
-Approx Max Current Draw: N/A (5A for 1s)
 
 ## CON Board - REV C
 ### Hardware Features
@@ -97,8 +96,8 @@ Power Connections:
 Key ICs:
 * 
 
+Approx Max Current Draw: N/A
+
 ### Outline of Operation
 The CON board shall perform the following tasks:
 * 
-
-Approx Max Current Draw: N/A
