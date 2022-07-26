@@ -9,7 +9,9 @@ Power Connections:
 * +5V
 
 Key ICs:
-* 
+* ATSAMD51P20A-AU
+
+Approx Max Current Draw: 250mA 
 
 ### Outline of Operation
 The MCU board shall perform the following tasks:
@@ -30,6 +32,8 @@ Key ICs:
 The RF board shall perform the following tasks:
 * 
 
+Approx Max Current Draw: 50mA 
+
 ## SEN Board - REV B
 ### Hardware Features
 Data Connections:
@@ -45,6 +49,8 @@ Key ICs:
 The SEN board shall perform the following tasks:
 * 
 
+Approx Max Current Draw:50mA
+
 ## PWR Board - REV D
 ### Hardware Features
 Data Connections:
@@ -56,9 +62,12 @@ Power Connections:
 Key ICs:
 * 
 
+
 ### Outline of Operation
 The PWR board shall perform the following tasks:
 * 
+
+Approx Max Current Draw: ? 
 
 ## DEP Board - REV B
 ### Hardware Features
@@ -75,6 +84,8 @@ Key ICs:
 The DEP board shall perform the following tasks:
 * 
 
+Approx Max Current Draw: N/A (5A for 1s)
+
 ## CON Board - REV C
 ### Hardware Features
 Data Connections:
@@ -90,3 +101,4 @@ Key ICs:
 The CON board shall perform the following tasks:
 * 
 
+Approx Max Current Draw: N/A
