@@ -5,13 +5,11 @@ Data Connections:
 * I2C
 
 Power Connections:
-* +3.3V
+* +3V3
 * +5V
 
 Key ICs:
 * ATSAMD51P20A-AU microcontroller
-
-Approx Max Current Draw: 250mA 
 
 ### Outline of Operation
 The MCU board shall perform the following tasks:
@@ -26,9 +24,7 @@ Power Connections:
 * 
 
 Key ICs:
-* 
-
-Approx Max Current Draw: 50mA 
+* RN2483-A LoRa Transceiver
 
 ### Outline of Operation
 The RF board shall perform the following tasks:
@@ -49,8 +45,6 @@ Key ICs:
 * XA1110 GPS Module
 * MPU-9250 Accelerometer + Gyroscope 
 
-Approx Max Current Draw:50mA
-
 ### Outline of Operation
 The SEN board shall perform the following tasks:
 * 
@@ -58,15 +52,14 @@ The SEN board shall perform the following tasks:
 ## PWR Board - REV D
 ### Hardware Features
 Data Connections:
-* 
+* N/A
 
 Power Connections:
-* 
+* +3V3
+* +5V
 
 Key ICs:
-* 
-
-Approx Max Current Draw: ? 
+* N/A (Two switching regs, TBD)
 
 ### Outline of Operation
 The PWR board shall perform the following tasks:
@@ -75,15 +68,15 @@ The PWR board shall perform the following tasks:
 ## DEP Board - REV B
 ### Hardware Features
 Data Connections:
-* 
+* GPIO #TBD
 
 Power Connections:
-* 
+* SRAD Batt
 
 Key ICs:
-* 
+* N/A (Optocoupler, Lin VReg, FET switch)
 
-Approx Max Current Draw: N/A (5A for 1s)
+Approx Max Current Draw: 1.25A for 1s
 
 ### Outline of Operation
 The DEP board shall perform the following tasks:
@@ -92,15 +85,13 @@ The DEP board shall perform the following tasks:
 ## CON Board - REV C
 ### Hardware Features
 Data Connections:
-* 
+* N/A
 
 Power Connections:
-* 
+* SRAD Batt
 
 Key ICs:
-* 
-
-Approx Max Current Draw: N/A
+* N/A
 
 ### Outline of Operation
 The CON board shall perform the following tasks:
