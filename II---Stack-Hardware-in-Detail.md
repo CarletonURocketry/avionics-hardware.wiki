@@ -9,7 +9,7 @@ Power Connections:
 * +5V
 
 Key ICs:
-* ATSAMD51P20A-AU
+* ATSAMD51P20A-AU microcontroller
 
 Approx Max Current Draw: 250mA 
 
@@ -37,13 +37,17 @@ The RF board shall perform the following tasks:
 ## SEN Board - REV B
 ### Hardware Features
 Data Connections:
-* 
+* I2C
+* SPI
+* GPIO 0,1,4,5,6,7,22,23
 
 Power Connections:
-* 
+* +3V3
 
 Key ICs:
-* 
+* MS5611 Barometric Pressure Sensor
+* XA1110 GPS Module
+* MPU-9250 Accelerometer + Gyroscope 
 
 Approx Max Current Draw:50mA
 
