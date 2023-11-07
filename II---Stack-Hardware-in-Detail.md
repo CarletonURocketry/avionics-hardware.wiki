@@ -1,30 +1,40 @@
-## MCU Board - REV D
+## MCU/PWR Board - REV D
 ### Hardware Features
 Data Connections:
-* SPI
 * I2C
+* UART3
+* GPIO 0, 1
 
 Power Connections:
 * +3V3
 * +5V
+* SRAD BATT
 
 Key ICs:
-* ATSAMD51P20A-AU microcontroller
+* Raspberry Pi 4B 4Gb
+* 3.3V Linear regulator (TBD)
+* 5V linear regulator (TBD)
+* Battery charge detection IC (TBD) (I2C Address: TBD)
+* Thermistor interface IC (TBD) (I2C Address: TBD)
 
 ### Outline of Operation
 The MCU board shall perform the following tasks:
 * 
 
-## RF Board - REV D
+## RF Board - REV F
 ### Hardware Features
 Data Connections:
-* 
+UART
+I2C
 
 Power Connections:
-* 
+* 3V3
+* USB-C
 
 Key ICs:
 * RN2483-A LoRa Transceiver
+* M24C02 I2C Board ID EEPROM (I2C Address: 0x54)
+
 
 ### Outline of Operation
 The RF board shall perform the following tasks:
@@ -34,65 +44,27 @@ The RF board shall perform the following tasks:
 ### Hardware Features
 Data Connections:
 * I2C
-* SPI
-* GPIO 0,1,4,5,6,7,22,23
 
 Power Connections:
 * +3V3
 
 Key ICs:
-* MS5611 Barometric Pressure Sensor
-* XA1110 GPS Module
-* MPU-9250 Accelerometer + Gyroscope 
+* 2 x MS5611 Barometric Pressure Sensor (I2C Address: 0x76 + 0x77)
+* MAX-M10S GPS Module (I2C Address: 0x42)
+* LSM6DSO32 Accelerometer + Gyroscope (I2C Address: 0x6B)
+* SHT41 Temperature + Humidity sensor (I2C Address: 0x44)
+* M24C02 I2C Board ID EEPROM (I2C Address: 0x50)
+
 
 ### Outline of Operation
 The SEN board shall perform the following tasks:
 * 
 
-## PWR Board - REV D
-### Hardware Features
-Data Connections:
-* N/A
+Approx +3V3 current draw
+* MS5611: 2 x *** mA
+* MAX-M10S: *** mA
+* LSM6DSO32: *** mA
+* SHT41: *** mA
+* M20C02: *** mA
 
-Power Connections:
-* +3V3
-* +5V
-
-Key ICs:
-* N/A (Two switching regs, TBD)
-
-### Outline of Operation
-The PWR board shall perform the following tasks:
-* 
-
-## DEP Board - REV B
-### Hardware Features
-Data Connections:
-* GPIO #TBD
-
-Power Connections:
-* SRAD Batt
-
-Key ICs:
-* N/A (Optocoupler, Lin VReg, FET switch)
-
-Approx Max Current Draw: 1.25A for 1s
-
-### Outline of Operation
-The DEP board shall perform the following tasks:
-* 
-
-## CON Board - REV C
-### Hardware Features
-Data Connections:
-* N/A
-
-Power Connections:
-* SRAD Batt
-
-Key ICs:
-* N/A
-
-### Outline of Operation
-The CON board shall perform the following tasks:
-* 
+All I2C addresses are 7 bit addresses with the 8 bit a read/write selector.
