@@ -21,6 +21,11 @@ Key ICs:
 The MCU board shall perform the following tasks:
 * 
 
+Approx Operating +3V3 current draw
+* TBD Charge Detection: *** mA
+* TBD Thermistor Interface: *** mA
+* M24C02: 1 mA
+
 ## RF Board - REV F
 ### Hardware Features
 Data Connections:
@@ -39,6 +44,10 @@ Key ICs:
 ### Outline of Operation
 The RF board shall perform the following tasks:
 * 
+Approx Operating +3V3 current draw
+* RN2483: 40 mA
+* M24C02: 1 mA
+
 
 ## SEN Board - REV B
 ### Hardware Features
@@ -61,10 +70,10 @@ The SEN board shall perform the following tasks:
 * 
 
 Approx +3V3 current draw
-* MS5611: 2 x *** mA
-* MAX-M10S: *** mA
-* LSM6DSO32: *** mA
-* SHT41: *** mA
-* M20C02: *** mA
+* MS5611: 2 x 10 uA
+* MAX-M10S: 10 mA, max 100 mA
+* LSM6DSO32: 1 mA
+* SHT41: 0.5 uA
+* M24C02: 1 mA
 
 All I2C addresses are 7 bit addresses with the 8 bit a read/write selector.
